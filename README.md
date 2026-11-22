@@ -73,7 +73,7 @@ Have an idea, a business, or a project in mind?
 
 Let's transform your vision into a powerful digital experience.
 
-🌍 **Official Website:** https://sifr-uae.vercel.app/
+🌍 **Official Website:** <a href="https://sifr-uae.vercel.app/">www.sifr.com</a>
 
 💼 **GitHub:** Explore our repositories and projects.
 
