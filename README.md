@@ -1,94 +1,131 @@
+ <div align="center">
 
-<div align="center">
+# 🌍 [Welcome to SIFR AGENCY!](https://www.sifr24.online/)
 
-# <a href="https://sifr-uae.vercel.app/" target="_blank"> Hi, We're SIFR Agency! 👋</a>
+### Connecting Bangladeshi Job Seekers with Global Opportunities 🚀
 
-### Turning Ideas Into Digital Experiences 🚀
+**Overseas Employment | International Job Opportunities | Recruitment Support**
 
-**Creative Web Design | Professional Web Development | Innovative Digital Solutions**
-
-<a href="https://sifr-uae.vercel.app/" target="_blank">
-  <img src="https://img.shields.io/badge/Visit_Our_Website-sifr--uae.vercel.app-blue?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit SIFR Agency Website"/>
-</a>
+[![Visit Website](https://img.shields.io/badge/Visit_Our_Website-sifr24.online-blue?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.sifr24.online/)
 
 </div>
 
 ---
 
-## 🌐 About SIFR Agency
+## 🌐 About SIFR AGENCY
 
-**SIFR Agency** is a modern digital agency dedicated to helping businesses, startups, entrepreneurs, and established brands build a powerful online presence through creative website design, professional web development, and innovative digital solutions.
+**SIFR AGENCY** is an overseas employment information and candidate support platform dedicated to connecting job seekers in Bangladesh with international employment opportunities.
 
-SIFR Agency specializes in transforming ideas into visually stunning, user-friendly, and high-performing digital experiences.
+Our mission is to make overseas job searching more accessible, transparent, and organized by providing a platform where candidates can explore international job vacancies, discover recruitment opportunities, submit applications, and track their application progress.
 
-We believe that a website is more than just an online presence; it is a powerful business tool that communicates a brand's identity, builds customer trust, showcases products and services, and drives business growth.
+We help candidates navigate the overseas employment journey by providing job information, application guidance, recruitment resources, and professional support.
 
-Our mission is to help businesses succeed in the digital world by combining creativity, technology, strategy, and performance.
+Through our platform, job seekers can explore opportunities across multiple countries, connect with recruitment partners, create professional CVs, and stay informed about their applications.
 
-Whether a client needs a modern business website, a professional portfolio, an e-commerce platform, a landing page, or a fully customized web application, SIFR Agency is committed to delivering digital solutions that make a difference.
+**Our goal is to make international employment opportunities easier to discover and access for everyone.**
 
 ## 💼 Our Services
 
-- 🌐 Business Website Design & Development
-- 🎨 UI/UX Design
-- 💻 Custom Web Application Development
-- 🛒 E-commerce Website Development
-- 📱 Responsive & Mobile-Friendly Websites
-- 🚀 Landing Page Design & Development
-- ⚡ Website Optimization & Performance
-- 🔧 Custom Digital Solutions
+We provide a range of services and resources to support candidates and recruitment partners.
+
+- 🌍 International Job Opportunities
+- 💼 Overseas Employment Information
+- 📝 Online Job Application Support
+- 📊 Application Tracking System
+- 📄 Professional CV Builder
+- 🤝 Recruitment Agency Partnerships
+- 📢 Recruitment News & Announcements
+- 📚 Overseas Employment Resources & Guidelines
+- 🛂 BMET Registration Guidance
+- 💬 Candidate Support & Assistance
 
 ## 🎯 Our Mission
 
-To empower businesses with innovative, creative, and technology-driven digital solutions that strengthen their online presence, improve customer experiences, and accelerate business growth.
+To empower Bangladeshi job seekers by providing accessible international employment information, transparent recruitment opportunities, and reliable application support.
+
+We aim to simplify the overseas job search process and help candidates make informed decisions about their international career journeys.
 
 ## 🔭 Our Vision
 
-To become a trusted digital partner for businesses worldwide by delivering exceptional web experiences, embracing modern technologies, and transforming creative ideas into meaningful digital products.
+To become a trusted digital platform for overseas employment opportunities, connecting talented individuals from Bangladesh with global employers and recruitment partners.
 
-## ⭐ Why Choose SIFR Agency?
+We envision a future where every job seeker can discover legitimate opportunities, access reliable information, and pursue international career opportunities with greater confidence.
 
-- **Creative Approach:** Unique and modern design concepts.
-- **User-Focused:** Simple, intuitive, and engaging experiences.
-- **Performance Driven:** Fast, optimized, and reliable websites.
-- **Modern Technology:** Built using modern web technologies.
-- **Business Oriented:** Solutions designed to achieve real business goals.
-- **Quality Focused:** Attention to detail in every project.
+## ⭐ Why Choose SIFR AGENCY?
 
-## 🛠️ Our Expertise
+- **Accessible Opportunities:** Discover international job opportunities in one place.
+- **Transparency:** Access job details, recruitment information, and applicable candidate costs.
+- **Application Tracking:** Follow your application progress through your personal dashboard.
+- **Candidate Support:** Receive guidance throughout the overseas employment application process.
+- **Professional CV Building:** Create and download professional CVs.
+- **Verified Recruitment Partners:** Explore recruitment partners identified as verified on our platform.
+- **Helpful Resources:** Learn about overseas employment, documentation, interviews, and recruitment safety.
 
-We focus on creating modern digital experiences through:
+## 🌍 Explore Our Platform
 
-- Frontend Development
-- Backend Development
-- Website Architecture
-- Responsive Web Design
-- Database Integration
-- API Integration
-- Custom Web Solutions
+| Platform Feature | Description |
+|---|---|
+| International Jobs | Explore overseas job vacancies by country and category. |
+| Online Applications | Create an account and apply for available opportunities. |
+| Application Tracking | Monitor application status and progress. |
+| CV Builder | Create and download professional CVs. |
+| Recruitment Partners | Discover recruitment agencies and partners. |
+| News & Announcements | Stay updated with recruitment news. |
+| Resources | Access useful overseas employment guides. |
+| Candidate Support | Get guidance about application procedures and documentation. |
 
-## 🤝 Let's Build Something Amazing
+## 🤝 For Recruitment Partners
 
-Have an idea, a business, or a project in mind?
+SIFR AGENCY also welcomes recruitment agencies interested in expanding their reach and connecting with potential candidates in Bangladesh.
 
-Let's transform your vision into a powerful digital experience.
+Our platform provides opportunities for recruitment partners to:
 
-🌍 **Official Website:** <a href="https://sifr-uae.vercel.app/">www.sifr.com</a>
+- Showcase their agency profiles.
+- Publish international job vacancies.
+- Reach interested and qualified candidates.
+- Expand their recruitment network.
+- Connect with job seekers across Bangladesh.
 
-💼 **GitHub:** Explore our repositories and projects.
+Together, we can make international recruitment more accessible and transparent.
 
-📩 **Contact:** Visit our website to connect with us.
+## 🔐 Our Commitment to Transparency
+
+We believe trust and transparency are essential in overseas employment.
+
+- Our platform does not charge candidates for using the platform.
+- Applicable candidate costs are disclosed on individual job listings.
+- Recruitment decisions are made by the respective employers and recruitment partners.
+- Visa approvals are subject to the relevant embassy and immigration authorities.
+- We encourage candidates to verify recruitment information and avoid fraudulent job offers.
+
+## 🚀 Start Your International Career Journey
+
+Are you looking for employment opportunities abroad?
+
+Explore available international vacancies, create your account, build your CV, and submit applications through our platform.
+
+**Your global career journey starts with the right opportunity.**
+
+🌐 **Official Website:** [www.sifr24.online](https://www.sifr24.online/)
+
+💼 **Explore Jobs:** [Find International Opportunities](https://www.sifr24.online/)
+
+📄 **Create Your CV:** Build and download your professional CV.
+
+🤝 **Become a Partner:** Connect with SIFR AGENCY for recruitment partnership opportunities.
+
+📩 **Contact Email:** sifragency24@gmail.com
 
 ---
 
 <div align="center">
 
-### <a href="https://sifr-uae.vercel.app/">SIFR Agency</a>
+### [SIFR AGENCY](https://www.sifr24.online/)
 
-**Your Vision, Our Digital Expertise.**
+**Connecting Talent with Global Opportunities.**
 
-*Creating Digital Experiences. Empowering Businesses. Building the Future.*
+*Empowering Job Seekers. Supporting Careers. Connecting the World.*
 
-© SIFR Agency | All Rights Reserved
+© 2026 SIFR AGENCY | All Rights Reserved.
 
 </div>
